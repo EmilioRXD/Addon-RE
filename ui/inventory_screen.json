@@ -1,0 +1,5 @@
+{
+    "recipe_inventory_screen_content": {
+        "$is_inventory_screen": true
+    }
+}

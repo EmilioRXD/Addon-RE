@@ -1,0 +1,18 @@
+{
+    "root_panel": {
+        "modifications": [
+            {
+                "array_name": "controls",
+                "operation": "insert_front",
+                "value": [
+                    {
+                        "durability_low_notification_panel@hud_ds-dtv.durability_low_notification_panel": {}
+                    },
+                    {
+                        "durability_tools_panel@hud_ds-dtv.durability_tools_panel": {}
+                    }
+                ]
+            }
+        ]
+    }
+}
