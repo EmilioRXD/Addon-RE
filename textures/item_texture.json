@@ -1,0 +1,8 @@
+{
+    "resource_pack_name": "SignksMC",
+    "texture_data": {
+        "pro_chat_item": {
+            "textures": "textures/items/pro_chat_item"
+        }
+    }
+}

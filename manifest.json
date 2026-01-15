@@ -1,0 +1,45 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"SignksMC"
+		],
+		"url": "https://discord.gg/TtbfgNP8s2"
+	},
+	"header": {
+		"name": "§l§cESFYS§7|Pro Chat BE v1.2",
+		"description": "§l§7Complemto de utilidad §r[Chat]§7§l creado por §r[SignksMC] §7§len §r[ESFYS-Studio]",
+		"min_engine_version": [
+			1,
+			20,
+			0
+		],
+		"uuid": "bbc36848-83ad-480a-a0ab-a3ceca29b16d",
+		"version": [
+			1,
+			2,
+			1
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "81d4a7fb-b370-4d9d-bc88-e1f19ed1d2c4",
+			"version": [
+				1,
+				2,
+				1
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "97ab33e6-26fa-4145-bccc-c64fad670a60",
+			"version": [
+				1,
+				2,
+				1
+			]
+		}
+	]
+}

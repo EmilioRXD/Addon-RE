@@ -1,0 +1,38 @@
+{
+    "$use_custom_emojis": false,
+    "$custom_emoji_icon": "\uEF00",
+    "$custom_emoji_category_name": "Custom emojis!",
+    "$emojis_list": [
+        {
+            "row_1@chat.emoji_stack_panel_unit": {
+                "$emoji_code_1": "\uE000",
+                "$emoji_code_2": "\uE001",
+                "$emoji_code_3": "\uE004",
+                "$emoji_code_4": "\uE005"
+            }
+        },
+        {
+            "row_2@chat.emoji_stack_panel_unit": {
+                "$emoji_code_1": "^_^",
+                "$emoji_code_2": "^_~"
+            }
+        },
+        {
+            "row_3@chat.emoji_stack_panel_unit": {
+                "$emoji_code_1": "\uE100",
+                "$emoji_code_2": "\uE101",
+                "$emoji_code_3": "\uE102",
+                "$emoji_code_4": "\uE103"
+            }
+        },
+        {
+            "row_4@chat.emoji_stack_panel_unit": {
+                "$emoji_code_1": "\uE104",
+                "$emoji_code_2": "\uE105",
+                "$emoji_code_3": "\uE106",
+                "$emoji_code_4": "\uE107"
+            }
+        }
+    ],
+    "$credit_section_visible": true
+}
