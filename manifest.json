@@ -17,8 +17,8 @@
 		"uuid": "bbc36848-83ad-480a-a0ab-a3ceca29b16d",
 		"version": [
 			1,
-			2,
-			3
+			3,
+			2
 		]
 	},
 	"modules": [
@@ -27,8 +27,8 @@
 			"uuid": "81d4a7fb-b370-4d9d-bc88-e1f19ed1d2c4",
 			"version": [
 				1,
-				2,
-				3
+				3,
+				2
 			]
 		}
 	],
@@ -37,8 +37,8 @@
 			"uuid": "97ab33e6-26fa-4145-bccc-c64fad670a60",
 			"version": [
 				1,
-				2,
-				3
+				3,
+				2
 			]
 		}
 	]
